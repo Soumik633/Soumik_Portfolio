@@ -1,0 +1,741 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="alternate icon" type="image/x-icon" href="portfolio_3254.png">
+  <title>Soumik Pal | Data Science & ML Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net">
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <link rel="preload" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/devicon.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/devicon.min.css">
+  </noscript>
+</head>
+<body>
+  <div class="cursor-dot"></div>
+  <div class="cursor-ring"></div>
+  <canvas id="matrixCanvas"></canvas>
+  <div class="tech-particles" id="techParticles"></div>
+
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">SP<span class="dot">.</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#certifications">Certs</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <section class="hero" id="hero">
+    <div class="hero-bg-grid"></div>
+    <div class="hero-content">
+      <div class="hero-photo-wrap">
+        <div class="hero-photo-ring"></div>
+        <img
+          src="https://drive.google.com/thumbnail?id=11_0OlSQO2nAWq-P9-p0SE41poVRG6H8m&sz=w1000"
+          alt="Soumik Pal"
+          class="hero-photo"
+          id="heroPhoto"
+          onerror="this.style.display='none';document.getElementById('photoFallback').style.display='flex'"
+        />
+        <div class="photo-fallback" id="photoFallback">
+          <i class="fa-solid fa-user"></i>
+        </div>
+      </div>
+
+      <div class="hero-text">
+        <h1 class="hero-name">Soumik <span class="accent">Pal</span></h1>
+        <p class="hero-title">
+          <span class="typed-text" id="typedText"></span><span class="cursor-blink">|</span>
+        </p>
+        <p class="hero-intro">
+          I am a Computer Science Engineering student at <strong>Lovely Professional University</strong>
+          specializing in <strong>Data Science and Machine Learning</strong>. Passionate about
+          data-driven problem solving and continuously improving skills in programming, data analysis,
+          and software development. My goal is to become a <strong>Data Scientist</strong> and
+          contribute to impactful technological solutions. After B.Tech, I aim to pursue
+          <strong>M.Tech</strong> and eventually a <strong>PhD</strong>.
+        </p>
+        <div class="hero-btns">
+          <a href="#projects" class="btn btn-primary"><i class="fa-solid fa-code-branch"></i> View Projects</a>
+          <a href="#contact" class="btn btn-outline"><i class="fa-solid fa-paper-plane"></i> Contact Me</a>
+          <a id="resumeBtn" href="https://drive.google.com/file/d/12FYufzVzUem5pvaj64tgA4l63mLUxQ4T/view?usp=drive_link" target="_blank" class="btn btn-ghost">
+            <i class="fa-solid fa-file-arrow-down"></i> View Resume
+          </a>
+        </div>
+        <div class="hero-stack">
+          <span><i class="devicon-python-plain colored"></i> Python</span>
+          <span><i class="devicon-pandas-plain colored"></i> Pandas</span>
+          <span><i class="devicon-numpy-plain colored"></i> NumPy</span>
+          <span><i class="devicon-mysql-plain colored"></i> SQL</span>
+          <span><i class="devicon-html5-plain colored"></i> HTML</span>
+          <span><i class="devicon-css3-plain colored"></i> CSS</span>
+          <span><i class="devicon-javascript-plain colored"></i> JS</span>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-hint">
+      <span>Scroll Down</span>
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <section class="section about-section" id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">GET TO KNOW ME</span>
+        <h2 class="section-title">About <span class="accent">Me</span></h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-card glass-card">
+          <div class="about-icon"><i class="fa-solid fa-user-graduate"></i></div>
+          <h3>Who I Am</h3>
+          <p>
+            I am currently pursuing <strong>B.Tech in Computer Science Engineering</strong> with
+            specialization in <strong>Data Science and Machine Learning</strong> at Lovely Professional
+            University. I enjoy working with data, solving logical problems, and developing practical
+            programming solutions. My goal is to become a <strong>Data Scientist</strong> and
+            contribute to impactful data-driven innovations.
+          </p>
+        </div>
+        <div class="about-card glass-card">
+          <div class="about-icon"><i class="fa-solid fa-rocket"></i></div>
+          <h3>Career Goal</h3>
+          <p>
+            My long-term goal is to pursue <strong>M.Tech from premier institutes</strong>
+            and eventually pursue a <strong>PhD from a reputed institute such as IIT or IISc</strong>,
+            focusing on advanced research in <strong>Data Science and Machine Learning</strong>.
+          </p>
+        </div>
+        <div class="about-card glass-card">
+          <div class="about-icon"><i class="fa-solid fa-microchip"></i></div>
+          <h3>Interests</h3>
+          <p>
+            Machine Learning · Data Analysis · Algorithm Design · Problem Solving ·
+            Open Source · Research · Competitive Programming · Database Systems
+          </p>
+        </div>
+      </div>
+      <div class="stats-row">
+        <div class="stat-item">
+          <span class="stat-num" data-count="6">0</span><span class="stat-sym">+</span>
+          <span class="stat-label">Projects</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-num" data-count="4">0</span><span class="stat-sym">+</span>
+          <span class="stat-label">Certifications</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-num" data-count="9">0</span><span class="stat-sym">+</span>
+          <span class="stat-label">Technologies</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-num" data-count="80">0</span><span class="stat-sym">%</span>
+          <span class="stat-label">Dedication</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section skills-section" id="skills">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">WHAT I KNOW</span>
+        <h2 class="section-title">My <span class="accent">Skills</span></h2>
+      </div>
+
+      <div class="skills-block reveal">
+        <h3 class="skills-cat"><i class="fa-solid fa-code"></i> <strong>Programming Languages</strong></h3>
+        <div class="skills-grid">
+          <div class="skill-card reveal"><i class="devicon-java-plain colored skill-icon"></i><span>Java</span></div>
+          <div class="skill-card reveal"><i class="devicon-python-plain colored skill-icon"></i><span>Python</span></div>
+          <div class="skill-card reveal"><i class="devicon-c-plain colored skill-icon"></i><span>C Prog</span></div>
+          <div class="skill-card reveal"><i class="devicon-mysql-plain colored skill-icon"></i><span>SQL</span></div>
+          <div class="skill-card reveal"><i class="devicon-javascript-plain colored skill-icon"></i><span>JavaScript</span></div>
+        </div>
+      </div>
+
+      <div class="skills-block reveal">
+        <h3 class="skills-cat"><i class="fa-solid fa-layer-group"></i> <strong>Libraries & Technologies</strong></h3>
+        <div class="skills-grid">
+          <div class="skill-card reveal"><i class="devicon-numpy-plain colored skill-icon"></i><span>NumPy</span></div>
+          <div class="skill-card reveal"><i class="devicon-pandas-plain colored skill-icon"></i><span>Pandas</span></div>
+          <div class="skill-card reveal"><i class="devicon-html5-plain colored skill-icon"></i><span>HTML</span></div>
+          <div class="skill-card reveal"><i class="devicon-css3-plain colored skill-icon"></i><span>CSS</span></div>
+        </div>
+      </div>
+
+      <div class="skills-block reveal">
+        <h3 class="skills-cat"><i class="fa-solid fa-wrench"></i> <strong>Tools</strong></h3>
+        <div class="skills-grid">
+          <div class="skill-card reveal"><i class="devicon-github-original skill-icon"></i><span>GitHub</span></div>
+          <div class="skill-card reveal"><i class="devicon-git-plain colored skill-icon"></i><span>Git</span></div>
+          <div class="skill-card reveal"><i class="devicon-vscode-plain colored skill-icon"></i><span>VS Code</span></div>
+          <div class="skill-card reveal">
+            <svg width="27.5" height="27.5" viewBox="0 0 1600 1600" fill="currentColor" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M1333.25 0c36.86 0 66.75 29.885 66.75 66.75v1466.5c0 36.86-29.89 66.75-66.75 66.75H266.667c-36.819 0-66.667-29.85-66.667-66.67V866.667C200 829.848 229.848 800 266.667 800H525V466.667C525 429.848 554.848 400 591.667 400H850V66.75C850 29.885 879.885 0 916.75 0h416.5z" fill="#f6d751"/>
+              <path d="M1400 66.75v1466.5c0 36.86-29.89 66.75-66.75 66.75h-416.5c-36.865 0-66.75-29.89-66.75-66.75V66.75C850 29.885 879.885 0 916.75 0h416.5c36.87 0 66.75 29.885 66.75 66.75z" fill="#c87e0e"/>
+              <path d="M1075 466.667V1600H525V466.667C525 429.848 554.848 400 591.667 400h416.663c36.82 0 66.67 29.848 66.67 66.667z" fill="#e6ad10"/>
+            </svg>
+            <span>Power BI</span>
+          </div>
+          <div class="skill-card reveal"><i class="devicon-mysql-plain colored skill-icon"></i><span>MySQL</span></div>
+          <div class="skill-card reveal"><i class="devicon-jupyter-plain-wordmark colored skill-icon"></i><span>Jupyter</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section edu-section" id="education">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">MY JOURNEY</span>
+        <h2 class="section-title">Edu<span class="accent">cation</span></h2>
+      </div>
+      <div class="edu-timeline">
+        <div class="edu-item reveal">
+          <div class="edu-dot"><i class="fa-solid fa-graduation-cap"></i></div>
+          <div class="edu-card glass-card">
+            <span class="edu-badge current">Current</span>
+            <h3><strong>B.Tech – CSE (Data Science & ML)</strong></h3>
+            <p class="edu-institute"><i class="fa-solid fa-university"></i> Lovely Professional University, Punjab</p>
+            <p class="edu-detail">1st Semester | <strong>TGPA: 8.29</strong></p>
+            <button class="btn btn-sm btn-outline see-result-btn"
+              onclick="openGDriveDoc('16eHYLPaKvVGA5gxOGonPDNMvfKurBlfn', 'B.Tech 1st Year Result')">
+              <i class="fa-solid fa-eye"></i> See Result
+            </button>
+          </div>
+        </div>
+
+        <div class="edu-item reveal">
+          <div class="edu-dot"><i class="fa-solid fa-book-open"></i></div>
+          <div class="edu-card glass-card">
+            <span class="edu-badge">2024</span>
+            <h3><strong>Senior Secondary (XII) – Science (PCMC)</strong></h3>
+            <p class="edu-institute"><i class="fa-solid fa-school"></i> Vidyasagar Vidyapith, Midnapore</p>
+            <p class="edu-detail">WBCHSE Board | <strong>84.20%</strong></p>
+            <button class="btn btn-sm btn-outline see-result-btn"
+              onclick="openGDriveDoc('1hCbpkq7MwxwjzCNvsofr28qHX5oaYst_', 'Senior Secondary (XII) Result')">
+              <i class="fa-solid fa-eye"></i> See Result
+            </button>
+          </div>
+        </div>
+
+        <div class="edu-item reveal">
+          <div class="edu-dot"><i class="fa-solid fa-school"></i></div>
+          <div class="edu-card glass-card">
+            <span class="edu-badge">2022</span>
+            <h3><strong>Secondary (X)</strong></h3>
+            <p class="edu-institute"><i class="fa-solid fa-school"></i> Ramakrishna Mission Vidyabhavan, Midnapore</p>
+            <p class="edu-detail">WBSE Board | <strong>90.42%</strong></p>
+            <button class="btn btn-sm btn-outline see-result-btn"
+              onclick="openGDriveDoc('1m9DFYiLXCxf2RtGk2-acoa6ZwK61RKIJ', 'Secondary (X) Result')">
+              <i class="fa-solid fa-eye"></i> See Result
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section cert-section" id="certifications">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">ACHIEVEMENTS</span>
+        <h2 class="section-title">Certifi<span class="accent">cations</span></h2>
+      </div>
+
+      <div class="portfolio-marquee" aria-hidden="true">
+        <div class="portfolio-marquee-track">
+          <span>Power BI / Python / DBMS / Cloud Computing / Verified Learning</span>
+          <span>Power BI / Python / DBMS / Cloud Computing / Verified Learning</span>
+          <span>Power BI / Python / DBMS / Cloud Computing / Verified Learning</span>
+        </div>
+      </div>
+            <!-- Certificate 01 -->
+      <div class="portfolio-accordion cert-accordion">
+        <div class="accordion-item cert-accordion-item glass-card reveal">
+          <button class="accordion-trigger" type="button" aria-expanded="false" aria-controls="cert-panel-powerbi">
+            <span class="accordion-logo cert-logo">
+              <svg fill="none" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1600"><mask id="prefix__a" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="200" y="0" width="1200" height="1600">
+                <path d="M1333.25 0c36.86 0 66.75 29.885 66.75 66.75v1466.5c0 36.86-29.89 66.75-66.75 66.75H266.667c-36.819 0-66.667-29.85-66.667-66.67V866.667C200 829.848 229.848 800 266.667 800H525V466.667C525 429.848 554.848 400 591.667 400H850V66.75C850 29.885 879.885 0 916.75 0h416.5z" fill="#fff"/></mask><g mask="url(#prefix__a)"><path d="M1400 66.75v1466.5c0 36.86-29.89 66.75-66.75 66.75h-416.5c-36.865 0-66.75-29.89-66.75-66.75V66.75C850 29.885 879.885 0 916.75 0h416.5c36.87 0 66.75 29.885 66.75 66.75z" fill="url(#prefix__paint0_linear_8592:56198)"/><g filter="url(#prefix__filter0_dd_8592:56198)"><path d="M1075 466.667V1600H525V466.667C525 429.848 554.848 400 591.667 400h416.663c36.82 0 66.67 29.848 66.67 66.667z" fill="url(#prefix__paint1_linear_8592:56198)"/></g><path d="M200 866.667v666.663c0 36.82 29.848 66.67 66.667 66.67H750V866.667C750 829.848 720.152 800 683.333 800H266.667C229.848 800 200 829.848 200 866.667z" fill="url(#prefix__paint2_linear_8592:56198)"/></g><defs><linearGradient id="prefix__paint0_linear_8592:56198" x1="758.333" y1="0" x2="1447.82" y2="1507.15" gradientUnits="userSpaceOnUse"><stop stop-color="#E6AD10"/><stop offset="1" stop-color="#C87E0E"/></linearGradient><linearGradient id="prefix__paint1_linear_8592:56198" x1="524.955" y1="400" x2="1105.79" y2="1561.67" gradientUnits="userSpaceOnUse"><stop stop-color="#F6D751"/><stop offset="1" stop-color="#E6AD10"/></linearGradient><linearGradient id="prefix__paint2_linear_8592:56198" x1="199.955" y1="800" x2="519.784" y2="1581.68" gradientUnits="userSpaceOnUse"><stop stop-color="#F9E589"/><stop offset="1" stop-color="#F6D751"/></linearGradient><filter id="prefix__filter0_dd_8592:56198" x="391.667" y="300" width="816.667" height="1466.67" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feColorMatrix in="SourceAlpha" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/><feOffset dy="6.333"/><feGaussianBlur stdDeviation="6.333"/><feColorMatrix values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.2 0"/><feBlend in2="BackgroundImageFix" result="effect1_dropShadow_8592:56198"/><feColorMatrix in="SourceAlpha" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/><feOffset dy="33.333"/><feGaussianBlur stdDeviation="66.667"/><feColorMatrix values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.18 0"/><feBlend in2="effect1_dropShadow_8592:56198" result="effect2_dropShadow_8592:56198"/><feBlend in="SourceGraphic" in2="effect2_dropShadow_8592:56198" result="shape"/></filter></defs></svg>
+              <span class="brand-logo-text">upGrad</span>
+            </span>
+            <span class="accordion-heading"><strong>Advanced Power BI Workshop</strong></span>
+            <span class="accordion-chevron"><i class="fa-solid fa-chevron-down"></i></span>
+          </button>
+          <div class="accordion-panel" id="cert-panel-powerbi" aria-hidden="true">
+            <div class="accordion-panel-inner">
+              <p class="cert-issuer"><i class="fa-solid fa-calendar-check"></i> Issued: 20 Nov, 2025</p>
+              <p>Focused on data modeling, DAX formulas, dashboard creation, visualization techniques, and analytical insights using <strong>Power BI</strong>.</p>
+              <button class="btn btn-sm btn-primary cert-view-btn"
+                onclick="openGDriveDoc('1xgQZh8i5aSjI9cAgKyp2kaFwDwddkPHd', 'Advanced Power BI Workshop Certificate')">
+                <i class="fa-solid fa-certificate"></i> View Certificate
+              </button>
+            </div>
+          </div>
+        </div>
+            <!-- Certificate 02 -->
+        <div class="accordion-item cert-accordion-item glass-card reveal">
+          <button class="accordion-trigger" type="button" aria-expanded="false" aria-controls="cert-panel-python">
+            <span class="accordion-logo cert-logo">
+              <i class="devicon-python-plain colored"></i>
+              <span>Udemy</span>
+            </span>
+            <span class="accordion-heading"><strong>Python Programming for Beginners</strong></span>
+            <span class="accordion-chevron"><i class="fa-solid fa-chevron-down"></i></span>
+          </button>
+          <div class="accordion-panel" id="cert-panel-python" aria-hidden="true">
+            <div class="accordion-panel-inner">
+              <p class="cert-issuer"><i class="fa-solid fa-calendar-check"></i> Issued: 14 Sep, 2025</p>
+              <p>Covered Python fundamentals including variables, loops, functions, data structures, and basic programming logic through <strong>practical exercises</strong>.</p>
+              <button class="btn btn-sm btn-primary cert-view-btn"
+                onclick="openGDriveDoc('19d_evIFgtDH3IXE1_T9grUcvWffl2S1U', 'Python Programming Certificate')">
+                <i class="fa-solid fa-certificate"></i> View Certificate
+              </button>
+            </div>
+          </div>
+        </div>
+            <!-- Certificate 03 -->
+        <div class="accordion-item cert-accordion-item glass-card reveal">
+          <button class="accordion-trigger" type="button" aria-expanded="false" aria-controls="cert-panel-dbms">
+            <span class="accordion-logo cert-logo">
+              <i class="devicon-mysql-plain colored"></i>
+              <span>Scaler</span>
+            </span>
+            <span class="accordion-heading"><strong>DBMS Course</strong></span>
+            <span class="accordion-chevron"><i class="fa-solid fa-chevron-down"></i></span>
+          </button>
+          <div class="accordion-panel" id="cert-panel-dbms" aria-hidden="true">
+            <div class="accordion-panel-inner">
+              <p class="cert-issuer"><i class="fa-solid fa-calendar-check"></i> Issued: 12 Feb, 2026</p>
+              <p>Learned database fundamentals including relational databases, SQL operations, normalization, indexing, and concepts used in <strong>MySQL, Oracle, and SQL Server</strong>.</p>
+              <button class="btn btn-sm btn-primary cert-view-btn"
+                onclick="openGDriveDoc('1T_yW6BYP2fNfCVZ76qRtz4sEU4zTwF97', 'DBMS Course Certificate')">
+                <i class="fa-solid fa-certificate"></i> View Certificate
+              </button>
+            </div>
+          </div>
+        </div>
+            <!-- Certificate 04 -->
+        <div class="accordion-item cert-accordion-item glass-card reveal">
+          <button class="accordion-trigger" type="button" aria-expanded="false" aria-controls="cert-panel-cloud">
+            <span class="accordion-logo cert-logo">
+              <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" viewBox="0 0 120.65 122.88" style="enable-background:new 0 0 120.65 122.88" xml:space="preserve"><g><path d="M83.24,27.18c-0.69,0.34-1.37,0.7-2.05,1.1c-2.05,1.2-4.06,2.66-6.12,4.34l-4.39-5.03c1.51-1.41,3.16-2.69,4.91-3.82 c1.39-0.91,2.85-1.71,4.34-2.41c0.6-0.3,1.2-0.58,1.81-0.84c-2.9-5.13-7.07-8.81-11.79-11.08C65.24,7.18,59.95,6.31,54.81,6.8 c-5.11,0.49-10.08,2.35-14.18,5.54c-4.74,3.68-8.36,9.18-9.74,16.47l-0.43,2.28l-2.27,0.4c-2.22,0.39-4.21,0.92-5.95,1.6 c-1.69,0.66-3.19,1.46-4.51,2.41c-1.05,0.76-1.96,1.62-2.73,2.54c-2.39,2.86-3.5,6.45-3.47,10.08c0.03,3.69,1.23,7.41,3.44,10.47 c0.82,1.14,1.78,2.18,2.87,3.09c1.1,0.92,2.35,1.68,3.75,2.25c1.39,0.57,2.92,0.98,4.63,1.22h65.87c3.21-0.77,6.04-1.82,8.44-3.16 c2.39-1.34,4.34-2.96,5.8-4.91c2.27-3.02,3.39-7.3,3.43-11.68c0.05-4.6-1.07-9.22-3.26-12.59c-0.63-0.97-1.31-1.84-2.04-2.63 c-3.28-3.53-7.44-5.07-11.76-5.1C89.55,25.06,86.32,25.82,83.24,27.18L83.24,27.18L83.24,27.18z M113.31,84.26 c2.03,0,3.86,0.82,5.19,2.15c1.33,1.33,2.15,3.17,2.15,5.19c0,2.03-0.82,3.86-2.15,5.19c-1.33,1.33-3.17,2.15-5.19,2.15 c-2.03,0-3.86-0.82-5.19-2.15c-0.69-0.69-1.25-1.52-1.62-2.45H88.23c-1.44,0-2.61-1.17-2.61-2.61v-19.9H71.83v36.83 c0.98,0.37,1.86,0.95,2.58,1.67c1.33,1.33,2.15,3.17,2.15,5.19c0,2.03-0.82,3.86-2.15,5.19c-1.33,1.33-3.17,2.15-5.19,2.15 c-2.03,0-3.86-0.82-5.19-2.15c-1.33-1.33-2.15-3.17-2.15-5.19c0-2.03,0.82-3.86,2.15-5.19c0.73-0.73,1.6-1.3,2.58-1.67V71.84H51.02 v43.27c0,1.44-1.17,2.61-2.61,2.61H19.37c-0.36,1.15-0.99,2.18-1.82,3.01c-1.33,1.33-3.17,2.15-5.19,2.15 c-2.03,0-3.86-0.82-5.19-2.15c-1.33-1.33-2.15-3.17-2.15-5.19c0-2.03,0.82-3.86,2.15-5.19c1.33-1.33,3.17-2.15,5.19-2.15 c2.03,0,3.86,0.82,5.19,2.15c0.62,0.62,1.13,1.35,1.5,2.16H45.8V71.84H32.66v13.44c0,1.44-1.17,2.61-2.61,2.61H14.19 c-0.37,0.95-0.94,1.8-1.65,2.51c-1.33,1.33-3.17,2.15-5.19,2.15s-3.86-0.82-5.19-2.15C0.82,89.08,0,87.24,0,85.21 c0-2.03,0.82-3.86,2.15-5.19c1.33-1.33,3.17-2.15,5.19-2.15s3.86,0.82,5.19,2.15c0.74,0.74,1.33,1.65,1.7,2.65h13.2V71.84h-1.37 l-0.42-0.04c-2.42-0.31-4.63-0.88-6.62-1.7c-2.06-0.85-3.89-1.95-5.5-3.3c-1.52-1.27-2.86-2.72-4-4.29 c-3.03-4.18-4.66-9.29-4.7-14.37C4.81,43.01,6.41,37.9,9.86,33.76c1.12-1.34,2.43-2.57,3.94-3.66c1.75-1.27,3.76-2.35,6.02-3.23 c1.56-0.61,3.23-1.12,5-1.52c2-7.93,6.26-14.04,11.73-18.29c5.12-3.97,11.29-6.28,17.63-6.89C60.49-0.44,67,0.63,72.83,3.43 c6.38,3.06,11.93,8.15,15.54,15.32h0c1.45-0.23,2.9-0.34,4.35-0.33c6.1,0.04,11.98,2.22,16.62,7.22c0.97,1.05,1.89,2.22,2.75,3.54 c2.91,4.47,4.39,10.43,4.33,16.27c-0.06,5.73-1.61,11.43-4.77,15.63c-2.06,2.74-4.7,4.97-7.87,6.74c-3.05,1.71-6.61,3.01-10.6,3.93 l-0.74,0.09h-1.58v17.29h15.55c0.37-1.03,0.96-1.96,1.72-2.72C109.44,85.08,111.28,84.26,113.31,84.26L113.31,84.26z"/></g></svg>
+              <span class="brand-logo-text wide">Infosys</span>
+            </span>
+            <span class="accordion-heading"><strong>Introduction to Cloud Computing</strong></span>
+            <span class="accordion-chevron"><i class="fa-solid fa-chevron-down"></i></span>
+          </button>
+          <div class="accordion-panel" id="cert-panel-cloud" aria-hidden="true">
+            <div class="accordion-panel-inner">
+              <p class="cert-issuer"><i class="fa-solid fa-calendar-check"></i> Issued: 14 March, 2026</p>
+              <p>Covered cloud computing fundamentals including service models, deployment types, virtualization, infrastructure, and cloud platforms through <strong>practical learning concepts</strong>.</p>
+              <button class="btn btn-sm btn-primary cert-view-btn"
+                onclick="openGDriveDoc('1uven_rfeSaMKYs8hYk1QKQIwSdG3xoNz', 'Introduction to Cloud Computing Certificate')">
+                <i class="fa-solid fa-certificate"></i> View Certificate
+              </button>
+            </div>
+          </div>
+        </div>
+                    <!-- Certificate 05 -->
+        <div class="accordion-item cert-accordion-item glass-card reveal">
+          <button class="accordion-trigger" type="button" aria-expanded="false" aria-controls="cert-panel-cloud">
+            <span class="accordion-logo cert-logo">
+              <svg xmlns="http://www.w3.org/2000/svg" shape-rendering="geometricPrecision" text-rendering="geometricPrecision" image-rendering="optimizeQuality" fill-rule="evenodd" clip-rule="evenodd" viewBox="0 0 512 482.695"><path d="M240.625 233.453h262.834c4.705 0 8.541 3.836 8.541 8.539v185.527c0 4.704-3.836 8.539-8.541 8.539H240.625c-4.705 0-8.54-3.835-8.54-8.539V241.992c0-4.703 3.835-8.539 8.54-8.539zM189.703 21.401a192.494 192.494 0 00-13.834 2.244 186.605 186.605 0 00-36.759 11.374l.005.014c-12.006 5.164-23.18 11.199-33.496 18.121a189.727 189.727 0 00-28.75 23.676l-.039.039a189.612 189.612 0 00-18.145 20.937h61.414c17.609-25.326 40.776-50.794 69.604-76.405zm7.378 311.172h-55.774c14.852 19.337 33.461 38.588 55.774 57.749v39.343a214.569 214.569 0 01-25.087-3.486 206.03 206.03 0 01-40.163-12.409l-.542-.214c-12.967-5.577-25.197-12.205-36.671-19.904a209.875 209.875 0 01-31.757-26.14 209.751 209.751 0 01-26.131-31.75c-7.699-11.472-14.328-23.704-19.905-36.672l.015-.007-.015-.033C5.61 272.809 0 244.83 0 215.191c0-14.809 1.4-29.213 4.199-43.197a206.176 206.176 0 0112.412-40.163l.214-.542c5.577-12.968 12.206-25.198 19.905-36.672a209.794 209.794 0 0126.134-31.753 209.804 209.804 0 0131.754-26.136c11.474-7.699 23.704-14.327 36.671-19.904l.007.015.032-.015a206.201 206.201 0 0140.668-12.625C185.979 1.4 200.383 0 215.191 0 230 0 244.402 1.4 258.386 4.199A206.267 206.267 0 01298.55 16.61l.542.214c12.966 5.577 25.198 12.204 36.673 19.904a209.633 209.633 0 0131.751 26.136 209.449 209.449 0 0126.136 31.753c7.699 11.474 14.327 23.704 19.904 36.672l-.015.007.015.033a206.071 206.071 0 0112.626 40.663c2.037 10.174 3.333 20.569 3.887 31.182h-19.864c-.533-9.31-1.689-18.414-3.469-27.309a186.437 186.437 0 00-11.375-36.755l-.014.005c-3.219-7.485-6.776-14.645-10.676-21.476h-61.716c16.709 28.693 26.266 57.204 28.8 85.535H331.9c-2.85-28.097-13.496-56.605-32.092-85.535h-74.701v85.535h-3.025c-12.713 0-23.288 9.615-24.812 21.933H97.841c1.281 29.411 11.204 58.62 29.572 87.633h69.668v19.833zm-80.224 0H58.685a189.608 189.608 0 0018.145 20.938l.039.039a189.727 189.727 0 0028.75 23.676c10.316 6.922 21.49 12.957 33.496 18.121l.473.218a186.455 186.455 0 0036.28 11.168c4.094.819 8.233 1.506 12.416 2.061-29.787-25.09-53.631-50.494-71.427-76.221zM45.71 312.74h58.663c-16.344-28.809-25.163-58.019-26.303-87.633H20.068c1.095 23.321 6.08 45.392 14.953 66.162l.013-.005c3.219 7.484 6.777 14.645 10.676 21.476zM20.068 205.273h58.381c2.241-29.022 11.854-58.233 28.976-87.634H45.71a213.179 213.179 0 00-10.676 21.476l-.218.474a186.496 186.496 0 00-11.171 36.279c-1.913 9.562-3.106 19.364-3.577 29.405zm78.212 0h106.993v-87.634h-74.701c-19.059 29.651-29.769 58.859-32.292 87.634zm46.24-107.467h60.753V34.009c-24.463 21.488-44.692 42.753-60.753 63.797zm80.587 0h60.753c-16.061-21.044-36.29-42.309-60.753-63.797v63.797zm85.174 0h61.415a189.295 189.295 0 00-18.145-20.937l-.039-.039a189.74 189.74 0 00-28.749-23.676c-10.316-6.922-21.491-12.957-33.497-18.121l-.472-.218a186.728 186.728 0 00-36.282-11.17 192.34 192.34 0 00-13.835-2.244c28.827 25.611 51.995 51.079 69.604 76.405zm23.025 350.039h77.472c.205 13.399 5.727 25.416 20.686 34.85H312.621c12.045-8.725 20.736-19.271 20.685-34.85zm-77.622-197.339h232.742c4.168 0 7.543 3.401 7.543 7.543v142.026c0 4.142-3.401 7.543-7.543 7.543H255.684c-4.142 0-7.542-3.401-7.542-7.543l-.002-142.026c-.024-4.163 3.395-7.543 7.544-7.543z"/></svg>
+              <span class="brand-logo-text">upGrad</span>
+            </span>
+            <span class="accordion-heading"><strong>Data Scraping from Web to Insights</strong></span>
+            <span class="accordion-chevron"><i class="fa-solid fa-chevron-down"></i></span>
+          </button>
+          <div class="accordion-panel" id="cert-panel-cloud" aria-hidden="true">
+            <div class="accordion-panel-inner">
+              <p class="cert-issuer"><i class="fa-solid fa-calendar-check"></i> Issued: 05 May, 2026</p>
+              <p> Covered data scraping fundamentals including web extraction techniques, tools, automation, and transforming raw data into insights through <strong>practical learning concepts</strong>.</p>
+              <button class="btn btn-sm btn-primary cert-view-btn"
+                onclick="openGDriveDoc('1CmvBN11H-ve3RQAgymdZEFrld9cm6-c8', 'Datascraping From Web Certificate')">
+                <i class="fa-solid fa-certificate"></i> View Certificate
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section projects-section" id="projects">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">WHAT I'VE BUILT</span>
+        <h2 class="section-title">My <span class="accent">Projects</span></h2>
+      </div>
+
+      <div class="portfolio-marquee project-marquee" aria-hidden="true">
+        <div class="portfolio-marquee-track">
+          <span>HTML / CSS / JavaScript / Python / Live Demos / Source Code</span>
+          <span>HTML / CSS / JavaScript / Python / Live Demos / Source Code</span>
+          <span>HTML / CSS / JavaScript / Python / Live Demos / Source Code</span>
+        </div>
+      </div>
+
+      <!--
+        PROJECT ORDER GUIDE:
+        The projects appear in the same order as these HTML blocks.
+        To change ranking later, move one full:
+          <div class="accordion-item project-accordion-item ..."> ... </div>
+        block above or below another block.
+
+        Current order:
+        1-2: Python projects
+        3-4: HTML + CSS projects
+        5+: HTML + CSS + JavaScript projects
+      -->
+      <div class="portfolio-accordion project-accordion">
+        <div class="accordion-item project-accordion-item glass-card reveal">
+          <button class="accordion-trigger project-trigger" type="button" aria-expanded="false" aria-controls="project-panel-rps">
+            <span class="project-head-main">
+              <!-- Project 01 -->
+              <strong>Rock Paper Scissors Game</strong>
+              <span class="project-head-tech">
+                <i class="devicon-python-plain colored" title="Python"></i>
+              </span>
+            </span>
+            <span class="accordion-chevron"><i class="fa-solid fa-chevron-down"></i></span>
+          </button>
+          <div class="accordion-panel" id="project-panel-rps" aria-hidden="true">
+            <div class="accordion-panel-inner">
+              <p>A Python-based command-line game using conditional logic and the <strong>random module</strong> to simulate the classic Rock-Paper-Scissors gameplay.</p>
+              <div class="project-tags"><span>Python</span></div>
+              <div class="project-btns">
+                <a href="https://github.com/Soumik633/Cartoon-Character-Card-Display" target="_blank" class="btn btn-sm btn-ghost">
+                  <i class="fa-brands fa-github"></i> View Code
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item project-accordion-item glass-card reveal">
+          <button class="accordion-trigger project-trigger" type="button" aria-expanded="false" aria-controls="project-panel-password">
+            <span class="project-head-main">
+              <!-- Project 02 -->
+              <strong>Random Password Generator</strong>
+              <span class="project-head-tech">
+                <i class="devicon-python-plain colored" title="Python"></i>
+              </span>
+            </span>
+            <span class="accordion-chevron"><i class="fa-solid fa-chevron-down"></i></span>
+          </button>
+          <div class="accordion-panel" id="project-panel-password" aria-hidden="true">
+            <div class="accordion-panel-inner">
+              <p>A Python program that generates <strong>secure 10-character passwords</strong> using random selection and string operations to create strong combinations of letters and digits.</p>
+              <div class="project-tags"><span>Python</span></div>
+              <div class="project-btns">
+                <a href="https://github.com/Soumik633/Cartoon-Character-Card-Display" target="_blank" class="btn btn-sm btn-ghost">
+                  <i class="fa-brands fa-github"></i> View Code
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item project-accordion-item glass-card reveal">
+          <button class="accordion-trigger project-trigger" type="button" aria-expanded="false" aria-controls="project-panel-cartoon">
+            <span class="project-head-main">
+              <!-- Project 03 -->
+              <strong>Cartoon Character Card Display</strong>
+              <span class="project-head-tech">
+                <i class="devicon-html5-plain colored" title="HTML"></i>
+                <i class="devicon-css3-plain colored" title="CSS"></i>
+              </span>
+            </span>
+            <span class="accordion-chevron"><i class="fa-solid fa-chevron-down"></i></span>
+          </button>
+          <div class="accordion-panel" id="project-panel-cartoon" aria-hidden="true">
+            <div class="accordion-panel-inner">
+              <p>A creative UI layout displaying cartoon character cards with layered rotation effects and hover interactions, highlighting <strong>CSS positioning and styling skills</strong>.</p>
+              <div class="project-tags"><span>HTML</span><span>CSS</span></div>
+              <div class="project-btns">
+                <a href="https://github.com/Soumik633/Cartoon-Character-Card-Display" target="_blank" class="btn btn-sm btn-ghost">
+                  <i class="fa-brands fa-github"></i> View Code
+                </a>
+                <a href="https://soumik633.github.io/Cartoon-Character-Card-Display/" target="_blank" class="btn btn-sm btn-primary">
+                  <i class="fa-solid fa-globe"></i> Live Demo
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item project-accordion-item glass-card reveal">
+          <button class="accordion-trigger project-trigger" type="button" aria-expanded="false" aria-controls="project-panel-shapes">
+            <span class="project-head-main">
+              <!-- Project 04 -->
+              <strong>Square-Circle-Rhombus Game</strong>
+              <span class="project-head-tech">
+                <i class="devicon-html5-plain colored" title="HTML"></i>
+                <i class="devicon-css3-plain colored" title="CSS"></i>
+              </span>
+            </span>
+            <span class="accordion-chevron"><i class="fa-solid fa-chevron-down"></i></span>
+          </button>
+          <div class="accordion-panel" id="project-panel-shapes" aria-hidden="true">
+            <div class="accordion-panel-inner">
+              <p>An interactive web interface featuring geometric shapes that change colors on hover, demonstrating <strong>layout techniques, transformations,</strong> and styling.</p>
+              <div class="project-tags"><span>HTML</span><span>CSS</span></div>
+              <div class="project-btns">
+                <a href="https://github.com/Soumik633/Square-Circle-Game" target="_blank" class="btn btn-sm btn-ghost">
+                  <i class="fa-brands fa-github"></i> View Code
+                </a>
+                <a href="https://soumik633.github.io/Square-Circle-Game/" target="_blank" class="btn btn-sm btn-primary">
+                  <i class="fa-solid fa-globe"></i> Live Demo
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item project-accordion-item glass-card reveal">
+          <button class="accordion-trigger project-trigger" type="button" aria-expanded="false" aria-controls="project-panel-calculator">
+            <span class="project-head-main">
+              <!-- Project 05 -->
+              <strong>Beginner-Level Calculator</strong>
+              <span class="project-head-tech">
+                <i class="devicon-html5-plain colored" title="HTML"></i>
+                <i class="devicon-css3-plain colored" title="CSS"></i>
+                <i class="devicon-javascript-plain colored" title="JavaScript"></i>
+              </span>
+            </span>
+            <span class="accordion-chevron"><i class="fa-solid fa-chevron-down"></i></span>
+          </button>
+          <div class="accordion-panel" id="project-panel-calculator" aria-hidden="true">
+            <div class="accordion-panel-inner">
+              <p>A beginner-friendly digital calculator with a clean interface performing basic arithmetic operations using interactive buttons and <strong>real-time calculations</strong>.</p>
+              <div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+              <div class="project-btns">
+                <a href="https://github.com/Soumik633/Calculator_Project" target="_blank" class="btn btn-sm btn-ghost">
+                  <i class="fa-brands fa-github"></i> View Code
+                </a>
+                <a href="https://soumik633.github.io/Beginner-Level-Calculator/" target="_blank" class="btn btn-sm btn-primary">
+                  <i class="fa-solid fa-globe"></i> Live Demo
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item project-accordion-item glass-card reveal">
+          <button class="accordion-trigger project-trigger" type="button" aria-expanded="false" aria-controls="project-panel-greenomics">
+            <span class="project-head-main">
+              <!-- Project 06 -->
+              <strong>Greenomics: Deforestation Impact</strong>
+              <span class="project-head-tech">
+                <i class="devicon-html5-plain colored" title="HTML"></i>
+                <i class="devicon-css3-plain colored" title="CSS"></i>
+                <i class="devicon-javascript-plain colored" title="JavaScript"></i>
+              </span>
+            </span>
+            <span class="accordion-chevron"><i class="fa-solid fa-chevron-down"></i></span>
+          </button>
+          <div class="accordion-panel" id="project-panel-greenomics" aria-hidden="true">
+            <div class="accordion-panel-inner">
+              <p>A web application for exploring deforestation and its economic impact, showcasing <strong>interactive design and environmental awareness principles</strong>.</p>
+              <div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+              <div class="project-btns">
+                <a href="https://github.com/Soumik633/Greenomics-Webpage" target="_blank" class="btn btn-sm btn-ghost">
+                  <i class="fa-brands fa-github"></i> View Code
+                </a>
+                <a href="https://greenomics-webpage.onrender.com" target="_blank" class="btn btn-sm btn-primary">
+                  <i class="fa-solid fa-globe"></i> Live Demo
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item project-accordion-item glass-card reveal">
+          <button class="accordion-trigger project-trigger" type="button" aria-expanded="false" aria-controls="project-panel-quantix">
+            <span class="project-head-main">
+              <!-- Project 07 -->
+              <strong>Quantix: Pro Scientific Calculator</strong>
+              <span class="project-head-tech">
+                <i class="devicon-html5-plain colored" title="HTML"></i>
+                <i class="devicon-css3-plain colored" title="CSS"></i>
+                <i class="devicon-javascript-plain colored" title="JavaScript"></i>
+              </span>
+            </span>
+            <span class="accordion-chevron"><i class="fa-solid fa-chevron-down"></i></span>
+          </button>
+          <div class="accordion-panel" id="project-panel-quantix" aria-hidden="true">
+            <div class="accordion-panel-inner">
+              <p>A modern and responsive Scientific Calculator Web App built with HTML, CSS, and JavaScript <strong>featuring advanced math functions and clean UI</strong>.</p>
+              <div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+              <div class="project-btns">
+                <a href="https://github.com/Soumik633/Quantix-Pro-Scientific-Calculator" target="_blank" class="btn btn-sm btn-ghost">
+                  <i class="fa-brands fa-github"></i> View Code
+                </a>
+                <a href="https://quantixbysoumik.netlify.app/" target="_blank" class="btn btn-sm btn-primary">
+                  <i class="fa-solid fa-globe"></i> Live Demo
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item project-accordion-item glass-card reveal">
+          <button class="accordion-trigger project-trigger" type="button" aria-expanded="false" aria-controls="project-panel-github-users">
+            <span class="project-head-main">
+              <!-- Project  -->
+               
+              <!-- Project 08 -->
+              <strong>GitHub: Find Users Easily</strong>
+              <span class="project-head-tech">
+                <i class="devicon-html5-plain colored" title="HTML"></i>
+                <i class="devicon-css3-plain colored" title="CSS"></i>
+                <i class="devicon-javascript-plain colored" title="JavaScript"></i>
+                <svg class="tailwind-icon" viewBox="0 0 54 33" role="img" aria-label="Tailwind CSS">
+                  <path fill="currentColor" d="M27 0C19.8 0 15.3 3.6 13.5 10.8c2.7-3.6 5.85-4.95 9.45-4.05 2.05.51 3.52 2 5.15 3.65 2.66 2.7 5.75 5.83 12.4 5.83 7.2 0 11.7-3.6 13.5-10.8-2.7 3.6-5.85 4.95-9.45 4.05-2.05-.51-3.52-2-5.15-3.65C36.74 3.13 33.65 0 27 0ZM13.5 16.23C6.3 16.23 1.8 19.83 0 27.03c2.7-3.6 5.85-4.95 9.45-4.05 2.05.51 3.52 2 5.15 3.65 2.66 2.7 5.75 5.83 12.4 5.83 7.2 0 11.7-3.6 13.5-10.8-2.7 3.6-5.85 4.95-9.45 4.05-2.05-.51-3.52-2-5.15-3.65-2.66-2.7-5.75-5.83-12.4-5.83Z"/>
+                </svg>
+              </span>
+            </span>
+            <span class="accordion-chevron"><i class="fa-solid fa-chevron-down"></i></span>
+          </button>
+          <div class="accordion-panel" id="project-panel-github-users" aria-hidden="true">
+            <div class="accordion-panel-inner">
+              <p>A web application that searches GitHub users and displays their profiles, repositories, and key details <strong>using the GitHub API in real time</strong>.</p>
+              <div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Tailwind CSS</span><span>GitHub API</span></div>
+              <div class="project-btns">
+                <a href="https://github.com/Soumik633/GitHub-User-Finder" target="_blank" class="btn btn-sm btn-ghost">
+                  <i class="fa-brands fa-github"></i> View Code
+                </a>
+                <a href="https://githubuserfinderbysoumik.netlify.app/" target="_blank" class="btn btn-sm btn-primary">
+                  <i class="fa-solid fa-globe"></i> Live Demo
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section contact-section" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">REACH OUT</span>
+        <h2 class="section-title">Get In <span class="accent">Touch</span></h2>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-links-col">
+          <h3>Connect with me</h3>
+          <div class="contact-links">
+            <a href="https://github.com/Soumik633" target="_blank" class="contact-link-card">
+              <i class="fa-brands fa-github"></i>
+              <span><strong>GitHub</strong><small>Soumik633</small></span>
+            </a>
+            <a href="https://www.linkedin.com/in/soumikpal-data" target="_blank" class="contact-link-card">
+              <i class="fa-brands fa-linkedin" style="color:#0a66c2"></i>
+              <span><strong>LinkedIn</strong><small>Soumik Pal</small></span>
+            </a>
+            <a href="https://www.hackerrank.com/profile/Soumik_675" target="_blank" class="contact-link-card">
+              <i class="fa-brands fa-hackerrank"></i>
+              <span><strong>HackerRank</strong><small>Soumik_675</small></span>
+            </a>
+            <a href="https://leetcode.com/u/Soumik_675" target="_blank" class="contact-link-card">
+              <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="m15.42 16.94-2.25 2.17a2.1 2.1 0 0 1-1.52.56 2.1 2.1 0 0 1-1.52-.56l-3.61-3.63a2.18 2.18 0 0 1-.58-1.55 2.07 2.07 0 0 1 .58-1.52l3.6-3.65a2.1 2.1 0 0 1 1.53-.54 2.08 2.08 0 0 1 1.52.55l2.25 2.17A1.14 1.14 0 0 0 17 9.33l-2.17-2.2a4.24 4.24 0 0 0-2-1.12l2.06-2.08a1.15 1.15 0 0 0-1.62-1.62l-8.43 8.42a4.48 4.48 0 0 0-1.24 3.2 4.57 4.57 0 0 0 1.24 3.23l3.63 3.63A4.38 4.38 0 0 0 11.66 22a4.45 4.45 0 0 0 3.2-1.25L17 18.56a1.14 1.14 0 0 0-1.61-1.62z"/><path d="M19.34 12.84h-8.45a1.12 1.12 0 0 0 0 2.24h8.45a1.12 1.12 0 0 0 0-2.24"/>
+              </svg>
+              <span><strong>LeetCode</strong><small>Soumik_675</small></span>
+            </a>
+            <a href="https://codechef.com/users/soumik_675" target="_blank" class="contact-link-card">
+              <svg width="24px" height="24px" viewBox="0 0 24 24" role="img" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <title>CodeChef icon</title>
+                <path d="M11.007 0c-.787.031-1.515.37-2.222.685a12.27 12.27 0 01-1.864.703c-.635.176-1.3.354-1.814.788-.222.18-.356.439-.529.662-.309.486-.448 1.067-.457 1.638.036.61.216 1.2.376 1.786.368 1.262.807 2.503 1.197 3.759.366 1.161.703 2.344 1.294 3.416.197.394.35.808.535 1.206.027.067.052.158.142.149.136-.012.243-.115.368-.164.828-.414 1.74-.642 2.655-.749.708-.074 1.43-.078 2.131.054.72.163 1.417.426 2.092.724.36.172.719.348 1.088.498.048.04.135.058.16-.016.219-.327.469-.635.667-.976.495-1.061.522-2.279 1.038-3.331.358-.721.892-1.337 1.266-2.048.175-.266.431-.467.588-.747.437-.669.78-1.398 1.05-2.15.102-.293.172-.612.09-.919-.06-.299-.202-.57-.318-.848a2.481 2.481 0 00-.278-.66c-.407-.676-1.07-1.149-1.743-1.536-1.045-.59-2.196-.969-3.351-1.28A20.733 20.733 0 0011.426.01a5.005 5.005 0 00-.42-.01zm-.889.606c-.261.223-.363.569-.468.883-.168.568-.263 1.163-.207 1.756.064 1.062.197 2.12.33 3.175.18 1.352.387 2.7.677 4.034.026.165.064.347.05.51-.115-.175-.182-.383-.258-.58-.25-.765-.432-1.549-.604-2.334a26.008 26.008 0 01-.562-4.317c-.025-.843-.004-1.726.37-2.501.118-.226.259-.46.48-.597a.411.411 0 01.218-.049l-.026.02zM6.516 1.77c.128 0 .139.159.168.252.266.798.422 1.628.679 2.428.174.649.238 1.323.308 1.991.097 1.039.108 2.085.246 3.12.026.199.082.393.119.59.01.067-.059.049-.083.014-.148-.161-.183-.391-.246-.592-.16-.645-.242-1.305-.334-1.962-.174-1.316-.287-2.64-.529-3.945-.158-.612-.356-1.215-.46-1.838.006-.051.093-.048.132-.058zM4.589 3.607c.229.056.365.268.512.434.4.535.54 1.204.695 1.843.283 1.265.446 2.553.725 3.82.131.666.293 1.326.507 1.971.014.051.035.133.038.17-.233-.43-.393-.896-.565-1.353-.598-1.698-.823-3.496-1.3-5.228-.133-.478-.308-.95-.596-1.358-.047-.088-.08-.204-.037-.297.006-.004.014-.003.02-.002zm12.646 13.196c-.136.007-.31.11-.276.267.094.218.334.308.526.416.441.216.938.29 1.358.546.092.06.149.197.064.287-.18.266-.47.44-.723.634-.372.266-.777.51-1.057.879-.066.107-.041.267.082.32.109.079.243.018.338-.051.518-.294.995-.654 1.478-1.002.32-.239.644-.477.926-.76.085-.135-.03-.274-.118-.371-.273-.285-.62-.487-.965-.67a4.959 4.959 0 00-1.458-.495 1.251 1.251 0 00-.175 0zM5.96 16.83c-.527.134-.997.42-1.474.673-.425.243-.854.496-1.205.841a.699.699 0 00-.172.488c.065.108.2.14.301.206.852.442 1.735.822 2.63 1.168.132.042.265.113.406.107.158-.02.309-.204.213-.356-.146-.243-.42-.361-.65-.506-.547-.303-1.154-.512-1.636-.918-.046-.091.094-.128.142-.18.549-.395 1.229-.593 1.713-1.077.089-.09.164-.259.048-.358-.086-.073-.206-.087-.316-.088zm8.115.793c-.43.027-.835.431-.774.876.032.259.089.525.228.749.12.18.33.286.546.287.273.031.59-.059.726-.318.137-.237.212-.514.205-.787-.038-.46-.466-.845-.93-.807zm-4.49.01c-.464.028-.807.505-.77.953.011.444.315.902.765.994.352.06.71-.19.803-.53.125-.35.132-.761-.044-1.095-.157-.25-.478-.327-.754-.322zm.112.653c.241.064.294.47.045.558-.141.034-.239-.12-.234-.244-.008-.127.05-.287.189-.314zm4.437.143c.097 0 .226.071.19.187-.013.171-.215.333-.377.226-.132-.07-.172-.296-.02-.368a.418.418 0 01.207-.045zm-3.518 2.977c-.553.051-1.044.335-1.542.559-.304.156-.662.312-1.005.187-.377-.12-.707-.35-1.059-.52-.075-.013-.061.077-.047.122.081.53.129 1.102.454 1.55.338.437.902.618 1.433.667.797.072 1.642-.118 2.271-.629.309-.262.571-.631.585-1.049-.006-.324-.244-.596-.524-.734a1.085 1.085 0 00-.566-.153zm2.58.008c-.396.052-.815.262-.972.65-.129.358.034.748.272 1.02.426.509 1.07.793 1.718.884.577.078 1.186.014 1.714-.24.438-.225.767-.655.85-1.142.064-.291.081-.59.124-.884-.066-.078-.148.038-.218.052-.337.142-.647.367-1.01.435-.363.024-.687-.172-1.015-.293-.43-.178-.851-.403-1.315-.478a1.21 1.21 0 00-.147-.004zm-2.881-5.091c-.07 0-.143.014-.216.03a2.93 2.93 0 00-.454.152c-.15.061-.292.127-.407.18a4.07 4.07 0 01-.218.092.277.277 0 01-.182-.034c-.062-.037-.12-.101-.141-.255l-.27.038c.031.218.14.37.27.45.13.079.268.09.378.067.085-.018.16-.058.276-.111.116-.053.255-.118.397-.176.143-.058.288-.11.41-.138a.52.52 0 01.252-.009c.14.06.19.13.215.179.025.05.03.067.03.067l.263-.06s.002-.024-.05-.128a.678.678 0 00-.35-.307.482.482 0 00-.204-.037zm2.744 3.937a.136.136 0 00-.102.05s-.122.148-.286.295c-.165.148-.38.28-.493.283-.112.003-.314-.118-.47-.26-.155-.14-.267-.284-.267-.284a.136.136 0 10-.214.167s.124.16.299.319c.175.16.397.337.66.33.259-.008.484-.19.666-.352.182-.163.315-.325.315-.325a.136.136 0 00-.108-.223z"/>
+              </svg>
+              <span><strong>CodeChef</strong><small>soumik_675</small></span>
+            </a>
+            <a href="mailto:info.soumikpal@gmail.com" class="contact-link-card">
+              <i class="fa-solid fa-envelope" style="color:#e94560"></i>
+              <span><strong>Email</strong><small>info.soumikpal@gmail.com</small></span>
+            </a>
+          </div>
+        </div>
+
+        <div class="contact-form-col">
+          <h3>Send a <strong>Message</strong></h3>
+          <form class="contact-form" id="contactForm" method="POST" action="https://formspree.io/f/xeeredzg">
+            <div class="form-group">
+              <label for="senderName">Your Name</label>
+              <input type="text" id="senderName" name="name" placeholder="John Doe" required />
+            </div>
+            <div class="form-group">
+              <label for="senderEmail">Your Email</label>
+              <input type="email" id="senderEmail" name="email" placeholder="john@example.com" required />
+            </div>
+            <div class="form-group">
+              <label for="senderMessage">Message</label>
+              <textarea id="senderMessage" name="message" placeholder="I'd love to connect about..." rows="5" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary full-width">
+              <i class="fa-solid fa-paper-plane"></i> Send Message
+            </button>
+          </form>
+          <div id="formSuccess" class="form-success" style="display:none">
+            <i class="fa-solid fa-circle-check"></i> Message sent! I'll get back to you soon.
+          </div>
+          <div id="formError" class="form-error" style="display:none">
+            <i class="fa-solid fa-circle-exclamation"></i> Something went wrong. Please email me directly.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <p>© 2026 <strong>Soumik Pal</strong>. All Rights Reserved.</p>
+      <p class="footer-sub">Designed and Developed by <strong>Soumik Pal</strong></p>
+      <div class="footer-icons">
+        <a href="https://github.com/Soumik633" target="_blank"><i class="fa-brands fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/soumikpal-data" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
+        <a href="mailto:info.soumikpal@gmail.com"><i class="fa-solid fa-envelope"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="modal-overlay" id="docModal" onclick="closeDocModal(event)">
+    <div class="modal-box">
+      <div class="modal-header">
+        <span id="modalTitle">Document</span>
+        <button class="modal-close" onclick="closeDoc()"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+      <div class="modal-body">
+        <iframe id="docFrame" src="" title="Document Viewer"></iframe>
+      </div>
+    </div>
+  </div>
+
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="fa-solid fa-chevron-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>

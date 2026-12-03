@@ -1,0 +1,10 @@
+# Editor / IDE settings
+.vscode/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
