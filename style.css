@@ -39,74 +39,6 @@ textarea {
   cursor: text;
 }
 
-.cursor-dot {
-  width: 8px;
-  height: 8px;
-  background: var(--accent);
-  border-radius: 50%;
-  position: fixed;
-  top: 0;
-  left: 0;
-  pointer-events: none;
-  z-index: 9999;
-  transform: translate(-50%, -50%);
-  transition: transform 0.08s ease;
-}
-.cursor-ring {
-  width: 36px;
-  height: 36px;
-  border: 2px solid var(--accent);
-  border-radius: 50%;
-  position: fixed;
-  top: 0;
-  left: 0;
-  pointer-events: none;
-  z-index: 9998;
-  transform: translate(-50%, -50%);
-  transition: transform 0.18s ease, width 0.2s, height 0.2s, border-color 0.2s;
-  opacity: 0.65;
-}
-
-.cursor-dot,
-.cursor-ring {
-  display: none;
-}
-
-#matrixCanvas {
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 100vw;
-  height: 100vh;
-  pointer-events: none;
-  z-index: 0;
-  opacity: 0;
-  display: none;
-}
-.tech-particles {
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  pointer-events: none;
-  z-index: 1;
-  overflow: hidden;
-  display: none;
-}
-.tech-particle {
-  position: absolute;
-  font-size: 1.1rem;
-  opacity: 0.07;
-  animation: floatParticle linear infinite;
-  user-select: none;
-}
-@keyframes floatParticle {
-  from { transform: translateY(100vh) rotate(0deg); opacity: 0; }
-  10%, 90% { opacity: 0.07; }
-  to { transform: translateY(-120px) rotate(360deg); opacity: 0; }
-}
-
 .navbar {
   position: fixed;
   top: 0;
@@ -456,7 +388,7 @@ textarea {
     border-color 0.32s ease,
     background 0.32s ease;
   transition-delay: var(--skill-delay, 0ms);
-  cursor: default;
+  cursor: pointer;
 }
 .skill-card::before {
   content: '';

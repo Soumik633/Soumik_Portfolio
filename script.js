@@ -1,81 +1,12 @@
 const FORMSPREE_ID = "xeeredzg";
 const GDRIVE_FOLDER_ID = "YOUR_FOLDER_ID_HERE";
 const GDRIVE_RESUME_ID = "YOUR_RESUME_FILE_ID_HERE";
-const ENABLE_BACKGROUND_EFFECTS = false;
 
 (function () {
   const btn = document.getElementById('resumeBtn');
   if (btn && GDRIVE_RESUME_ID !== "YOUR_RESUME_FILE_ID_HERE") {
     btn.href = `https://drive.google.com/file/d/${GDRIVE_RESUME_ID}/view`;
   }
-})();
-
-const cursorDot = document.querySelector('.cursor-dot');
-const cursorRing = document.querySelector('.cursor-ring');
-cursorDot?.remove();
-cursorRing?.remove();
-
-(function () {
-  if (!ENABLE_BACKGROUND_EFFECTS) {
-    document.getElementById('matrixCanvas')?.remove();
-    return;
-  }
-
-  const canvas = document.getElementById('matrixCanvas');
-  if (!canvas) return;
-  const ctx = canvas.getContext('2d');
-  let W, H, cols, drops;
-  const chars = '01アイウエオカキクケコ<>/{}[]#@$%PYTHON SQL DATA ML AI'.split('');
-
-  function init() {
-    W = canvas.width = window.innerWidth;
-    H = canvas.height = window.innerHeight;
-    cols = Math.floor(W / 18);
-    drops = Array(cols).fill(1);
-  }
-
-  function draw() {
-    ctx.fillStyle = 'rgba(245,245,240,0.05)';
-    ctx.fillRect(0, 0, W, H);
-    ctx.fillStyle = '#e94560';
-    ctx.font = '13px monospace';
-    drops.forEach((y, i) => {
-      const char = chars[Math.floor(Math.random() * chars.length)];
-      ctx.fillText(char, i * 18, y * 18);
-      if (y * 18 > H && Math.random() > 0.975) drops[i] = 0;
-      drops[i]++;
-    });
-  }
-
-  init();
-  setInterval(draw, 55);
-  window.addEventListener('resize', init);
-})();
-
-(function () {
-  if (!ENABLE_BACKGROUND_EFFECTS) {
-    document.getElementById('techParticles')?.remove();
-    return;
-  }
-
-  const container = document.getElementById('techParticles');
-  if (!container) return;
-  const icons = ['⚡','🤖','💡','📊','🧠','🔢','🖥️','⌨️','🐍','📈','🔬','💾','🌐','⚙️','📡','🔗','✨','🚀'];
-
-  function spawnParticle() {
-    const el = document.createElement('span');
-    el.className = 'tech-particle';
-    el.textContent = icons[Math.floor(Math.random() * icons.length)];
-    el.style.left = Math.random() * 100 + 'vw';
-    const dur = 12 + Math.random() * 18;
-    el.style.animationDuration = dur + 's';
-    el.style.animationDelay = (Math.random() * -dur) + 's';
-    container.appendChild(el);
-    setTimeout(() => el.remove(), (dur + 2) * 1000);
-  }
-
-  for (let i = 0; i < 18; i++) spawnParticle();
-  setInterval(spawnParticle, 1800);
 })();
 
 const navbar = document.getElementById('navbar');
